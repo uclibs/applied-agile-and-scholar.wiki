@@ -23,9 +23,9 @@
         * Development Workflow
         * Planning/requirements
     * Onboarding - pairing
-* DevOps and Deployment (15 minutes)
+* DevOps and Deployment (15 minutes - Glen)
     * Trends
     * Realities
         * Change management
-* Q&A (15 minutes - Glen)
+* Q&A (15 minutes)
     * Bring our own questions?
